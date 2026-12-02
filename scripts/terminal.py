@@ -1,4 +1,4 @@
-"""Gera assets/terminal-{light,dark}.svg: um terminal que digita uma vez e para.
+"""Gera assets/terminal-{light,dark}.svg: um terminal (estático ou animado, veja ANIMATE).
 
 Edite PROJECTS/STACK e rode: python3 scripts/terminal.py
 """
@@ -26,7 +26,15 @@ THEMES = {
 }
 W, LH, FS, X0 = 880, 26, 15, 32   # largura, altura de linha, fonte, margem
 COL_DESC, COL_STACK, COL_ITEMS = 150, 450, 110
+ANIMATE = False  # True: digita uma vez e para; False: imagem estática
 TYPE, OUT, PAUSE = 0.07, 0.09, 0.5  # segundos por tecla, por linha de saída, entre comandos
+
+
+ANIM_CSS = """  .o { opacity: 0; animation: on 0.01s steps(1) forwards; }
+  .cur { animation: on 0.01s steps(1) forwards, blink 1.1s steps(1) infinite; opacity: 0; }
+  @keyframes on { to { opacity: 1; } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+"""
 
 
 def build(theme: str) -> str:
@@ -76,11 +84,7 @@ def build(theme: str) -> str:
 <title>Terminal: whoami, projetos (Lumi, Varal, Raio-X, FitSync, Certame, Lynko) e stack de Luis Felipe</title>
 <style>
   text {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: {FS}px; white-space: pre; }}
-  .o {{ opacity: 0; animation: on 0.01s steps(1) forwards; }}
-  .cur {{ fill: {c["text"]}; animation: on 0.01s steps(1) forwards, blink 1.1s steps(1) infinite; opacity: 0; }}
-  @keyframes on {{ to {{ opacity: 1; }} }}
-  @keyframes blink {{ 0% {{ opacity: 1; }} 50% {{ opacity: 0; }} }}
-</style>
+{ANIM_CSS if ANIMATE else ""}</style>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{h - 1}" rx="12" fill="{c["win"]}" stroke="{c["border"]}"/>
 <path d="M0.5 40 V12.5 a12 12 0 0 1 12 -12 H{W - 12.5} a12 12 0 0 1 12 12 V40 Z" fill="{c["bar"]}"/>
 <line x1="0.5" y1="40" x2="{W - 0.5}" y2="40" stroke="{c["border"]}"/>

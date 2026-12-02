@@ -2,10 +2,6 @@
 <title>Terminal: whoami, projetos (Lumi, Varal, Raio-X, FitSync, Certame, Lynko) e stack de Luis Felipe</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; white-space: pre; }
-  .o { opacity: 0; animation: on 0.01s steps(1) forwards; }
-  .cur { fill: #1f2328; animation: on 0.01s steps(1) forwards, blink 1.1s steps(1) infinite; opacity: 0; }
-  @keyframes on { to { opacity: 1; } }
-  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
 </style>
 <rect x="0.5" y="0.5" width="879" height="515" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <path d="M0.5 40 V12.5 a12 12 0 0 1 12 -12 H867.5 a12 12 0 0 1 12 12 V40 Z" fill="#eaeef2"/>
