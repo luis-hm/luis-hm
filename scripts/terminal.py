@@ -1,4 +1,4 @@
-"""Gera assets/terminal-{light,dark}.svg: um terminal (estático ou animado, veja ANIMATE).
+"""Gera assets/perfil-{light,dark}.svg: um terminal (estático ou animado, veja ANIMATE).
 
 Edite PROJECTS/STACK e rode: python3 scripts/terminal.py
 """
@@ -99,5 +99,5 @@ if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "assets"
     out.mkdir(exist_ok=True)
     for theme in THEMES:
-        (out / f"terminal-{theme}.svg").write_text(build(theme), encoding="utf-8")
-        print(f"assets/terminal-{theme}.svg")
+        (out / f"perfil-{theme}.svg").write_text(build(theme), encoding="utf-8")
+        print(f"assets/perfil-{theme}.svg")
