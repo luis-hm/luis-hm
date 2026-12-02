@@ -1,14 +1,12 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perfil-dark.png">
+  <img alt="Luis Felipe — Full Stack Developer · Engenharia de Software @ UFC Russas. Projetos no varal: Lumi, Varal, Raio-X, FitSync, Certame e Lynko." src="assets/perfil-light.png" width="100%">
+</picture>
 
-# Luis Felipe
-
-**Full Stack Developer** · Engenharia de Software @ UFC · Russas, CE
-
-<sub>Construo APIs e interfaces que alguém usa de verdade.</sub>
-
-[LinkedIn](https://www.linkedin.com/in/luisdevhm) · [Email](mailto:luisfelipeholanda12@gmail.com)
-
-</div>
+<p align="center">
+  <sub>Construo APIs e interfaces que alguém usa de verdade.</sub><br>
+  <a href="https://www.linkedin.com/in/luisdevhm">LinkedIn</a> · <a href="mailto:luisfelipeholanda12@gmail.com">Email</a>
+</p>
 
 ---
 
@@ -32,9 +30,9 @@
 
 ### `$ stack`
 
-**back** &nbsp; `Python` `Django REST` `FastAPI` `NestJS` `Prisma`<br>
-**front** &nbsp; `TypeScript` `React` `Next.js` `Tailwind`<br>
-**dados & infra** &nbsp; `PostgreSQL` `Redis` `Docker`
+**back** &nbsp; <img src="https://cdn.simpleicons.org/python" height="14" alt="">&nbsp;`Python` &nbsp; <img src="https://cdn.simpleicons.org/django/44B78B" height="14" alt="">&nbsp;`Django REST` &nbsp; <img src="https://cdn.simpleicons.org/fastapi" height="14" alt="">&nbsp;`FastAPI` &nbsp; <img src="https://cdn.simpleicons.org/nestjs" height="14" alt="">&nbsp;`NestJS` &nbsp; <img src="https://cdn.simpleicons.org/prisma/8B949E" height="14" alt="">&nbsp;`Prisma`<br>
+**front** &nbsp; <img src="https://cdn.simpleicons.org/typescript" height="14" alt="">&nbsp;`TypeScript` &nbsp; <img src="https://cdn.simpleicons.org/react" height="14" alt="">&nbsp;`React` &nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/8B949E" height="14" alt="">&nbsp;`Next.js` &nbsp; <img src="https://cdn.simpleicons.org/tailwindcss" height="14" alt="">&nbsp;`Tailwind`<br>
+**dados & infra** &nbsp; <img src="https://cdn.simpleicons.org/postgresql" height="14" alt="">&nbsp;`PostgreSQL` &nbsp; <img src="https://cdn.simpleicons.org/redis" height="14" alt="">&nbsp;`Redis` &nbsp; <img src="https://cdn.simpleicons.org/docker" height="14" alt="">&nbsp;`Docker`
 
 <br>
 
